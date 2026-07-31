@@ -9,4 +9,3 @@ def send_welcome(message):
     bot.reply_to(message, "Привет! Бот успешно запущен и работает!")
 
 bot.infinity_polling()
-
